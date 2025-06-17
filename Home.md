@@ -101,7 +101,7 @@ Welcome to the hipstersteak--web wiki!
 </head>
 <body>
   <header>
-    <h1>Hipster Steak</h1>
+    <h1>Hipster Steak</h1> สาขากรมที่ดินบางบัวทอง (BBT)
     <p>สเต็กแนวคาเฟ่ | คาเฟ่สีเหลือง | บรรยากาศธรรมชาติ</p>
   </header>
 
